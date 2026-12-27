@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Live Instructions · Every-Step Injection",
+    "description": "Reads a local Markdown file on every agent step (default: $DSH_HOME/self-loop.md or ~/.dsh/self-loop.md) and injects its current contents into the conversation. Edits apply on the next step without restarting DSH. The chat and minimal presets, whose complete persona suppresses ordinary prompt sections, receive the same text as a required runtime-context reminder. Turning the plugin off or removing it stops the injection and DSH retires the section with a notice."
+  }
+}

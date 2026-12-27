@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "现行指令 · 全对话注入",
+    "description": "每一步都重新读取本地 Markdown 文件（默认 $DSH_HOME/self-loop.md 或 ~/.dsh/self-loop.md），把当前内容注入对话；修改文件后下一步生效，无需重启 DSH。chat 与 minimal 预设的 complete 人格会独占系统提示，这两个预设改为通过必需的运行时上下文提醒收到同一份内容。关闭或移除插件后停止注入，DSH 会追加一条不再适用的通知。"
+  }
+}

@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh-self-loop-arc" x1="8" y1="10" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63B5F8" />
+      <stop offset="1" stop-color="#3F77D8" />
+    </linearGradient>
+  </defs>
+  <g stroke="url(#dsh-self-loop-arc)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M18 7.5A10.5 10.5 0 0 1 28.34 16.18" />
+    <path d="M18 7.5A10.5 10.5 0 0 1 28.34 16.18" transform="rotate(120 18 18)" />
+    <path d="M18 7.5A10.5 10.5 0 0 1 28.34 16.18" transform="rotate(240 18 18)" />
+  </g>
+  <circle cx="18" cy="18" r="2.2" fill="#F0A63A" />
+</svg>

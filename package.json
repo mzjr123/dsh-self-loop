@@ -1,0 +1,54 @@
+{
+  "name": "dsh-self-loop",
+  "version": "1.1.0",
+  "description": "Inject the current contents of a local Markdown file into every DeepSeek Harness agent step. Edits apply on the next step without restarting DSH.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "run-tests.ps1",
+    "verify-installed.ps1",
+    "test",
+    "tools"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": "mzjr123",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mzjr123/dsh-self-loop.git"
+  },
+  "homepage": "https://github.com/mzjr123/dsh-self-loop#readme",
+  "bugs": {
+    "url": "https://github.com/mzjr123/dsh-self-loop/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "prompt",
+    "markdown",
+    "prompt-injection"
+  ]
+}

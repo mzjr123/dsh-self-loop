@@ -1,0 +1,22 @@
+# dsh-self-loop — bundle patch for DSH 0.4.0-rc.1.
+#
+# Inserts ONE Host plugin row. It contributes no tools, commands, UI or network.
+# `path` is read again on every proposed agent step, so edits to the prompt
+# file take effect on the next step without restarting DSH.
+#
+# If the profile's cordis.patch.yml overrides this row, restate the COMPLETE
+# config (a matching override replaces the whole config object).
+#
+# When `path` is omitted, the plugin reads:
+#   $DSH_HOME/self-loop.md   (when DSH_HOME is set)
+#   ~/.dsh/self-loop.md      (otherwise)
+- insert:
+    - id: dsh-self-loop
+      name: dsh-self-loop
+      config:
+        order: 100
+        contextOrder: 250
+        maxBytes: 65536
+        completePresets:
+          - chat
+          - minimal
